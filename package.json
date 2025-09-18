@@ -1,0 +1,17 @@
+{
+  "name": "fingerprintnodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "edge-js": "^24.0.5",
+    "fs": "^0.0.1-security"
+  }
+}
